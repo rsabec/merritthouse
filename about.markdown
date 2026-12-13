@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /about/
+photo_album_url: "https://photos.icloud.com/shared/album/085G1_5jN7R0_K6IlxUpafelQ"
 ---
 
 ## The Merritt and the steamboat landing
@@ -19,8 +20,17 @@ Decades earlier, Harriet Beecher Stowe, best known for *Uncle Tom’s Cabin*, se
 
 ![merritt-house](/images/4.jpeg)
 <br>
-<p> Steamboat Pier</p>
-<iframe src="https://drive.google.com/file/d/1kB1I1xeE-mkxwQuDTvGWu1oUZ1IjPxi5/preview" width="640" height="370" allow="autoplay"></iframe>
+{% assign pier_image_url = '/images/steamboat-pier-1921.jpg' | relative_url %}
+{% assign pier_link_url = page.photo_album_url | default: pier_image_url %}
+<p>Steamboat Pier, 1921</p>
+<figure>
+  <a href="{{ pier_link_url | escape }}" target="_blank" rel="noopener">
+    <img src="{{ pier_image_url }}" alt="Sepia image of the Merritt House steamboat pier with two people walking in the foreground" width="640" height="354" style="height: auto;" loading="lazy" decoding="async">
+  </a>
+  {% if page.photo_album_url %}
+  <figcaption>Click the photo to open the shared iCloud album in a new tab.</figcaption>
+  {% endif %}
+</figure>
 
 <hr>
 
