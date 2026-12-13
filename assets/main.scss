@@ -155,3 +155,128 @@
     }
   }
 }
+
+.merritt-downloads {
+  --downloads-ink: #183847;
+  --downloads-link: #215c68;
+  --downloads-border: #d6e0df;
+  --downloads-panel: #f4f2ea;
+
+  display: grid;
+  gap: 1.25rem;
+  color: var(--downloads-ink);
+
+  > p,
+  section > :last-child {
+    margin-bottom: 0;
+  }
+
+  h2 {
+    margin: 0 0 0.65rem;
+    font: 400 1.45rem/1.2 Georgia, "Times New Roman", serif;
+  }
+
+  a {
+    color: var(--downloads-link);
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--downloads-link);
+    outline-offset: 3px;
+  }
+
+  .downloads-access,
+  .downloads-group {
+    padding: clamp(1rem, 3vw, 1.4rem);
+    border: 1px solid var(--downloads-border);
+  }
+
+  .downloads-access {
+    background: var(--downloads-panel);
+    border-left: 4px solid var(--downloads-link);
+    overflow-wrap: anywhere;
+
+    a {
+      text-decoration: underline;
+    }
+  }
+
+  .downloads-guide {
+    display: inline-block;
+    font-weight: 600;
+  }
+
+  .downloads-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .downloads-group-wide {
+    grid-column: 1 / -1;
+  }
+
+  .downloads-group {
+    ul {
+      list-style: none;
+      margin: 0;
+    }
+
+    li {
+      border-top: 1px solid var(--downloads-border);
+    }
+
+    a {
+      display: flex;
+      min-height: 2.75rem;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.45rem 0.25rem;
+      box-sizing: border-box;
+    }
+
+    a:hover {
+      background: #eef4f3;
+      text-decoration: none;
+    }
+
+    time {
+      display: block;
+      color: var(--downloads-ink);
+      font-size: 0.875rem;
+    }
+  }
+
+  .downloads-file-name {
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .downloads-format {
+    color: var(--downloads-ink);
+    background: #eef4f3;
+    border: 1px solid var(--downloads-border);
+    border-radius: 0.25rem;
+    padding: 0.05rem 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .downloads-note {
+    border-top: 1px solid var(--downloads-border);
+    padding-top: 1.15rem;
+    font-size: 0.9rem;
+
+    h2 {
+      font-size: 1.3rem;
+    }
+  }
+
+  @media screen and (max-width: 640px) {
+    .downloads-groups {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}

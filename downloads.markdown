@@ -4,77 +4,141 @@ title: Downloads
 permalink: /downloads/
 ---
 
-<p>Access to Merritt House Condo Association Google Group requires a Google Account and associated email. Please reach out to the current Association Board with your Google Account's email.  If you are a new owner or resident and are unfamiliar with Google, gmail or Google Groups, please review the PDF provided below to setup your account with Google used for the Google Group </p>
-<a href="../files/New_Owner_Access_to_Google_Groups.pdf" download> New_Owner_Access_to_Google_Groups.pdf </a>
+<div class="merritt-downloads">
+  <p>These files supplement the resources shared in the Merritt House Condominium Association’s Google Group.</p>
 
-<p>Please refer to Google's own documentation if you need additional information by searching for 'how to setup a new Google Account'  </p>
-<hr>
-<p><h3>The Downloads below are additional to what is made available in the Merritt House Condo's Association Google Group.</h3>
-<hr>
-  When attempting to download files below you must be logged into your Google account that is associated with Merritt House Condo Association Google Groups to be granted access. If you are not an owner/member you will not be granted access.  If you are a member and can not download, please make sure you are using the same browser where you are currently logged into your Google Account in this session.  The supported Browser is Google Chrome ! </p>
-<hr>
-Plot plan - survey done November 17th 2008 : 
-	<a href="https://drive.google.com/file/d/1t45DL1FopYxRsHJDIbwkYTdxyFXAW3KG/view?usp=sharing" download>merritthouseSitePlan.pdf</a>
-<br>
-Zip file of additional miscellaneous Merritt House Survey Plats : 
-	<a href="https://drive.google.com/file/d/1ZGj6v7OhZCVX9SaaNvusUd_yGjRo_SF2/view?usp=sharing" download>Merritt House Survey Plats.zip</a>
-<br>
+  <section class="downloads-access" aria-labelledby="downloads-access-title">
+    <h2 id="downloads-access-title">Accessing owner documents</h2>
+    <p>The files below open in Google Drive and are restricted to Association members. Sign in with the Google Account you use for the Association’s Google Group. If Drive says you need access, first check that you’re signed in to that account.</p>
+    <p><strong>New to Merritt House?</strong> Send the Association Board the email address for the Google Account you’d like to use. You can <a href="https://support.google.com/accounts/answer/27441?hl=en">create a Google Account</a> with an email address you already have.</p>
+    <a class="downloads-guide" href="{{ '/files/New_Owner_Access_to_Google_Groups.pdf' | relative_url }}" download>Download the Google Groups setup guide (PDF)</a>
+  </section>
 
-<hr>
-<br>
-Bylaws of MHPV Condo  : 
-	<a href="https://drive.google.com/file/d/18as2LV-m3d9m8Y6i9J3FJGcempwQdYvQ/view?usp=sharing" download>Bylaws of MHPVCondo.pdf</a>
-	<br>
-Bylaws Revision 2013  : 
-	<a href="https://drive.google.com/file/d/1icucFTSuoA_o_X4opy4S_R0JixAFcO7u/view?usp=sharing" download>Bylaw revision 2013.pdf</a>
-	<br>	
-12_Merritt_House_Condo_Declaration : 
-	<a href="https://drive.google.com/file/d/1s-viYoOB5z28MgdlzMg6t4POdAgOD6FR/view?usp=sharing" download>12_Merritt_House_Condo_Declaration.pdf</a>
-	<br>		
-Merritt House Rules Regulations : 
-<a href="https://drive.google.com/file/d/1XmUvGLXyRZUH7qrozJWqAmRKKuQxwsI4/view?usp=sharing" download>Merritt_House_Rules_Regulations.pdf</a>
-<br>
-Merritt House Vendor List : 
-<a href="https://drive.google.com/file/d/11IXcQQ7Pbr_97-d7LUTMm8eIcrxwUewk/view?usp=drive_link" download>Merritt House Vendor_Update_List_June2026.pdf</a>
-<br>
-Merritt House Task List : 
-<a href="https://drive.google.com/file/d/1jz76DhL2WPatxDrJNx-3afmTAqjC45ZW/view?usp=drive_link" download>Merritt House_Task List_July2026.pdf</a>  
-<br>
-Suggested Regular Unit Maintenance : 
-<a href="https://drive.google.com/file/d/1YugUFC5XkmE3-uXgCUvrJWMfe_oNQ80y/view?usp=sharing" download>Suggested Regular Unit Maintenance.pdf</a>  
-<br>
-Merritt House Water Delivery Process : 
-<a href="https://drive.google.com/file/d/1JgNeTBuubhSDhWRR0SIw4hLfmBuHbruR/view?usp=sharing" download>Merritt_House_Water_Delivery_Process.pdf</a>
-<br>
-Archive of Drop Box files :
-<a href="https://drive.google.com/file/d/1rc1Xjh0k7CppZ81xgxNSAYQhWB4MBA1y/view?usp=sharing" download>DropBoxFilesMerrittHouse.zip</a>
-<br>
+  <div class="downloads-groups">
+    <section class="downloads-group" aria-labelledby="association-documents">
+      <h2 id="association-documents">Association documents</h2>
+      <ul role="list">
+        <li>
+          <a href="https://drive.google.com/file/d/18as2LV-m3d9m8Y6i9J3FJGcempwQdYvQ/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Condominium bylaws</span>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1icucFTSuoA_o_X4opy4S_R0JixAFcO7u/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Bylaws revision</span>
+              <time datetime="2013">2013</time>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1s-viYoOB5z28MgdlzMg6t4POdAgOD6FR/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Condominium declaration</span>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1XmUvGLXyRZUH7qrozJWqAmRKKuQxwsI4/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Rules and regulations</span>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+      </ul>
+    </section>
 
+    <section class="downloads-group" aria-labelledby="building-resources">
+      <h2 id="building-resources">Building and maintenance</h2>
+      <ul role="list">
+        <li>
+          <a href="https://drive.google.com/file/d/11IXcQQ7Pbr_97-d7LUTMm8eIcrxwUewk/view?usp=drive_link">
+            <span>
+              <span class="downloads-file-name">Vendor list</span>
+              <time datetime="2026-06">June 2026</time>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1jz76DhL2WPatxDrJNx-3afmTAqjC45ZW/view?usp=drive_link">
+            <span>
+              <span class="downloads-file-name">Task list</span>
+              <time datetime="2026-07">July 2026</time>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1YugUFC5XkmE3-uXgCUvrJWMfe_oNQ80y/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Suggested unit maintenance</span>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1JgNeTBuubhSDhWRR0SIw4hLfmBuHbruR/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Water delivery process</span>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+      </ul>
+    </section>
 
-<hr>
+    <section class="downloads-group downloads-group-wide" aria-labelledby="property-records">
+      <h2 id="property-records">Property plans and archives</h2>
+      <ul role="list">
+        <li>
+          <a href="https://drive.google.com/file/d/1t45DL1FopYxRsHJDIbwkYTdxyFXAW3KG/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Site plan and survey</span>
+              <time datetime="2008-11-17">November 17, 2008</time>
+            </span>
+            <span class="downloads-format">PDF</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1ZGj6v7OhZCVX9SaaNvusUd_yGjRo_SF2/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Additional survey plats</span>
+            </span>
+            <span class="downloads-format">ZIP</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://drive.google.com/file/d/1rc1Xjh0k7CppZ81xgxNSAYQhWB4MBA1y/view?usp=sharing">
+            <span>
+              <span class="downloads-file-name">Dropbox file archive</span>
+            </span>
+            <span class="downloads-format">ZIP</span>
+          </a>
+        </li>
+      </ul>
+    </section>
 
-<h3>Important Note</h3>
+  </div>
 
-<p>
-  This is a <strong>privately maintained personal website</strong> created by a
-  Merritt House owner as a practical way to share helpful information with neighbors
-  and fellow owners.
-</p>
+  <section class="downloads-note" aria-labelledby="downloads-note-title">
+    <h2 id="downloads-note-title">Important Note</h2>
+    <p>
+      This is a <strong>privately maintained personal website</strong> created by a
+      Merritt House owner as a practical way to share helpful information with neighbors
+      and fellow owners.
+    </p>
 
-<p>
-  Content is shared for general convenience and may be added, changed, or removed
-  at the discretion of the site owner. For Association matters, requests, or official
-  records, please contact the Merritt House Condominium Association directly.
-</p>
-
-
-
-
-
-
-
-
-
-
-
-
+    <p>
+      Content is shared for general convenience and may be added, changed, or removed
+      at the discretion of the site owner. For Association matters, requests, or official
+      records, please contact the Merritt House Condominium Association directly.
+    </p>
+  </section>
+</div>
