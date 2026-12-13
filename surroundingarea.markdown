@@ -12,7 +12,7 @@ A local guide for Merritt House owners and guests on Orr’s Island. Find grocer
 
 ## Groceries
 
-- **Quick island stop.** Bailey Island General Store (BIGS), 2124 Harpswell Islands Road, Bailey Island, for snacks and grocery basics. [Local market directory](https://harpswellmaine.org/general-stores-local-foods/)
+- **Quick island stop.** Bailey Island General Store (BIGS), 2124 Harpswell Islands Road, Bailey Island, for snacks and grocery basics. [Find BIGS on Google Maps](https://www.google.com/maps/search/?api=1&query=Bailey+Island+General+Store%2C+2124+Harpswell+Islands+Road%2C+Bailey+Island%2C+ME)
 - **Hannaford**, 8 Gurnet Road, Brunswick. Supermarket and pharmacy. [Store details](https://stores.hannaford.com/me/brunswick/8446)
 - **Shaw’s**, 147 Bath Road, Brunswick. Supermarket and pharmacy. [Store details](https://local.shaws.com/me/brunswick/147-bath-rd.html)
 - **Walmart Supercenter**, 15 Tibbetts Drive, Brunswick. Groceries and household supplies. [Store details](https://www.walmart.com/store/1939-brunswick-me)
@@ -25,7 +25,7 @@ A local guide for Merritt House owners and guests on Orr’s Island. Find grocer
 
 ## Emergency and town services
 
-- **For an emergency, call [911](tel:911).**
+- **For an emergency, call 911.**
 - **Cumberland County Sheriff, non-emergency.** [1-800-501-1111](tel:+18005011111). [Harpswell contact directory](https://www.harpswell.maine.gov/index.asp?SEC=%7B4EA3C04C-3A8F-4D14-BFC5-703E49627E4A%7D)
 - **Orr’s and Bailey Islands Fire Department.** [Local fire and rescue information](https://www.obifd.org/)
 - **MaineHealth Mid Coast Hospital Emergency Department**, 123 Medical Center Drive, Brunswick. [Hospital directions and details](https://www.mainehealth.org/services/emergency-care/mainehealth-mid-coast-hospital-emergency-department)
