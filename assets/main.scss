@@ -3,3 +3,155 @@
 ---
 
 @import "minima";
+
+
+.merritt-home {
+  --home-ink: #183847;
+  --home-link: #215c68;
+  --home-border: #d6e0df;
+  --home-panel: #f4f2ea;
+
+  display: grid;
+  gap: 1.75rem;
+  color: var(--home-ink);
+
+  h1,
+  h2,
+  p,
+  figure {
+    margin: 0;
+  }
+
+  h1,
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.15;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 6vw, 3.75rem);
+  }
+
+  h2 {
+    font-size: 1.65rem;
+    margin-bottom: 0.65rem;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  a {
+    color: var(--home-link);
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--home-link);
+    outline-offset: 3px;
+  }
+
+  .home-hero,
+  .home-history {
+    display: grid;
+    align-items: center;
+  }
+
+  .home-hero {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    background: var(--home-panel);
+  }
+
+  .home-intro {
+    padding: clamp(1.25rem, 4vw, 2rem);
+  }
+
+  .home-location {
+    margin: 0.45rem 0 0.9rem;
+    font-weight: 600;
+  }
+
+  .home-access {
+    margin-top: 0.85rem;
+  }
+
+  .home-porch {
+    align-self: end;
+
+    figcaption {
+      padding: 0.5rem 0.85rem;
+      font-size: 0.875rem;
+    }
+  }
+
+  .home-links {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+
+    a {
+      display: block;
+      box-sizing: border-box;
+      height: 100%;
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--home-border);
+    }
+
+    a:hover {
+      background: #eef4f3;
+      text-decoration: none;
+    }
+
+    a:hover strong {
+      text-decoration: underline;
+    }
+
+    strong,
+    span {
+      display: block;
+    }
+
+    span {
+      margin-top: 0.2rem;
+      color: var(--home-ink);
+      font-size: 0.875rem;
+    }
+  }
+
+  .home-history {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem;
+  }
+
+  .home-history-link {
+    display: inline-block;
+    margin-top: 0.65rem;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  .home-note {
+    border-top: 1px solid var(--home-border);
+    padding-top: 1.15rem;
+    font-size: 0.9rem;
+
+    h2 {
+      font-size: 1.3rem;
+    }
+
+    p + p {
+      margin-top: 0.6rem;
+    }
+  }
+
+  @media screen and (max-width: 640px) {
+    .home-hero,
+    .home-links,
+    .home-history {
+      grid-template-columns: 1fr;
+    }
+  }
+}
