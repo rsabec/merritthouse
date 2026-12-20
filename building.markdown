@@ -4,43 +4,89 @@ title: Building
 permalink: /building/
 ---
 
+<div class="merritt-building">
+  <p class="building-lead">Practical information for Merritt House owners and their guests, including parking, trash collection, winter access, and shared waterfront amenities.</p>
 
-<hr>
-<h2> Building Information</h2>
-<hr>
-<p> Vendor List, Task List, Bylaws, and Rules & Regulations are available on the Download tab. Please reach out to a board member for access credentials. </p>
-<hr>
-<br>
-<h1>Trash Collection</h1>
-<p>Weekly garbage pickup on Mondays including holidays.
-	<br>
-Service: Weekly pickup of trash, recycles, flattened cardboard. Trash should be double bagged and tied securely. Recycles should be in a single bag for easier containment. Returnables cannot be crushed. Disposal of trash is in marked bins and cans alongside the shed.<b> Recycles <u>cannot </u>include grocery or retail plastic bags or any shipping materials such as bubble wrap, plastic wrapping, Styrofoam inserts or peanuts, etc. These items are considered trash and should be disposed of accordingly.</b> Recycles can be placed in paper bags or loosely in the designated Rubbermaid cans.</p>
-<iframe src="https://drive.google.com/file/d/1pTm3o_28-fcXpnvxOdMJ1dVxrTvDyEEb/preview" width="640" height="480" allow="autoplay"></iframe>
-<h1>Parking</h1>
-<p> Merritt House parking lot is for residents and their guests. Parking spaces are designated as white dashes on the lot. The first three spaces at the Front Foyer are reserved for those residents who require closer and easy access to the entrance. Parking in front of the shed is not permitted during weekdays in order to allow trash pickup and maintenance truck parking. During the winter, residents will be asked via email or text to move their vehicle(s) from one side of the parking lot to the other to allow for snow plowing when needed - see Snow Plowing paragraph. Seasonal winter parking is the Southwest corner of the lot. Vehicles will not be moved for snow plowing so plan accordingly. Please coordinate with a year round board member resident to leave behind vehicle keys in the event the vehicle does need to be moved.  Boat trailers are permitted at the North end of the parking lot twice a year for launching and retrieving boats. Parking for RVs, cargo trailers, or other such vehicles is strongly discouraged. Please contact the Board President if an exception is requested.  </p>
-<h1>Snow Plowing</h1>
-<p> Snow removal is completed in two plowing sessions. When snow falls occur, please coordinate with other residents to park on one side of the lot. After the first 'half' of the lot is cleared, then move your vehicles to the other side for removal of the remaining snow. </p>
-<h1>Swim Flag</h1>
-<p> Place the flag anytime someone is swimming to alert nearby boats, kayaks, etc. that someone is in the water.  Please see <a href="/merritthouse/update/2024/06/29/SwimFlag.html">'blog' post from June 29th 2024 'Swim Flag'</a> for more information</p>
-<iframe src="https://drive.google.com/file/d/1h6ER7RcwTeaRGT18n2_rqZOatUGAuZI2/preview" width="480" height="640" allow="autoplay"></iframe>
-<h1> Kayak Roller </h1>
-<p>The new kayak roller has been installed to the immediate left of the swim ladder.   Please see <a href="/merritthouse/update/2024/06/29/KayakRollerInstalled2.html">'blog' post from June 29th 2024 'New Kayak Roller Installed and Ready For Use'</a> for more information </p>
+  <nav class="building-jump" aria-label="Building information sections">
+    <a href="#documents">Owner documents</a>
+    <a href="#trash">Trash and recycling</a>
+    <a href="#parking">Parking</a>
+    <a href="#snow">Snow plowing</a>
+    <a href="#waterfront">Waterfront amenities</a>
+    <a href="#helpful-items">Helpful items</a>
+  </nav>
 
-<iframe src="https://drive.google.com/file/d/13DQPJtj1NGWxFraXTclD5Sqb7XByVVLj/preview" width="640" height="480" allow="autoplay"></iframe>
+  <section id="documents" class="building-callout" aria-labelledby="documents-title">
+    <h2 id="documents-title">Owner documents</h2>
+    <p>Vendor and task lists, bylaws, and Rules and Regulations are available on the <a href="{{ '/downloads/' | relative_url }}">Downloads page</a>. These files are restricted to Association members. Please contact a board member if you need access.</p>
+  </section>
 
-<p><h1>Helpful miscellaneous Items</h1>
+  <div class="building-sections">
+    <section id="trash" class="building-section" aria-labelledby="trash-title">
+      <h2 id="trash-title">Trash and recycling</h2>
+      <p class="building-summary"><strong>Pickup is every Monday, including holidays.</strong></p>
+      <ul>
+        <li>Double-bag and securely tie all trash. Place it in the marked bins and cans beside the shed.</li>
+        <li>Flatten cardboard before disposal.</li>
+        <li>Place recyclables loose in the designated Rubbermaid cans or in paper bags for easier containment. Returnables must not be crushed.</li>
+        <li>Grocery and retail plastic bags, bubble wrap, plastic wrapping, Styrofoam inserts, packing peanuts, and other shipping materials are trash—not recycling.</li>
+      </ul>
+      <div class="building-media building-media-landscape">
+        <iframe src="https://drive.google.com/file/d/1pTm3o_28-fcXpnvxOdMJ1dVxrTvDyEEb/preview" title="Trash and recycling information" allow="autoplay" loading="lazy"></iframe>
+      </div>
+    </section>
 
-<ul>
-  <li> Andersen 400 series Windows - their Youtube video on how to open Double-Hung Windows for Cleaning and link for their parts site  </li>
+    <section id="parking" class="building-section" aria-labelledby="parking-title">
+      <h2 id="parking-title">Parking</h2>
+      <ul>
+        <li>The parking lot is for residents and their guests. Regular spaces are identified by white dashes.</li>
+        <li>The first three spaces at the front foyer are reserved for residents who need closer, easier access to the entrance.</li>
+        <li>Do not park in front of the shed on weekdays; that area is needed for trash pickup and maintenance vehicles.</li>
+        <li>Seasonal winter parking is in the southwest corner of the lot. Vehicles will not be moved for snow plowing, so coordinate with a year-round board member if you need to leave keys.</li>
+        <li>Boat trailers may use the north end of the lot twice a year for launching and retrieving boats.</li>
+        <li>Parking RVs, cargo trailers, or similar vehicles is strongly discouraged. Contact the Board President to request an exception.</li>
+      </ul>
+    </section>
 
-   <ul>
-     <li><iframe width="560" height="315" src="https://www.youtube.com/embed/Adz3IBK5M38?si=Zasy5Sl0Iqv1AhDb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></li>
-	  <li><a href="https://parts.andersenwindows.com/">Andersen window parts site</a></li>
-    </ul>
+    <section id="snow" class="building-section" aria-labelledby="snow-title">
+      <h2 id="snow-title">Snow plowing</h2>
+      <p>Snow is removed in two passes. When snow is expected, residents should coordinate to park on one side of the lot. After that half is cleared, move vehicles to the cleared side so the remaining half can be plowed.</p>
+    </section>
+  </div>
 
+  <section id="waterfront" class="building-section building-waterfront" aria-labelledby="waterfront-title">
+    <h2 id="waterfront-title">Waterfront amenities</h2>
+    <div class="building-amenities">
+      <article>
+        <div>
+          <h3>Swim flag</h3>
+          <p>Display the flag whenever someone is swimming so nearby boats and kayaks know someone is in the water.</p>
+          <a href="{{ '/merritthouse/update/2024/06/29/SwimFlag.html' | relative_url }}">Read the swim flag instructions</a>
+        </div>
+        <div class="building-media building-media-portrait">
+          <iframe src="https://drive.google.com/file/d/1h6ER7RcwTeaRGT18n2_rqZOatUGAuZI2/preview" title="Merritt House swim flag" allow="autoplay" loading="lazy"></iframe>
+        </div>
+      </article>
 
-</ul>
+      <article>
+        <div>
+          <h3>Kayak roller</h3>
+          <p>The kayak roller is immediately to the left of the swim ladder and helps with launching and retrieving kayaks and canoes.</p>
+          <a href="{{ '/merritthouse/update/2024/06/29/KayakRollerInstalled2.html' | relative_url }}">Read the kayak roller instructions</a>
+        </div>
+        <div class="building-media building-media-landscape">
+          <iframe src="https://drive.google.com/file/d/13DQPJtj1NGWxFraXTclD5Sqb7XByVVLj/preview" title="Kayak roller beside the swim ladder" allow="autoplay" loading="lazy"></iframe>
+        </div>
+      </article>
+    </div>
+  </section>
 
-
-
-</p>
+  <section id="helpful-items" class="building-section" aria-labelledby="helpful-items-title">
+    <h2 id="helpful-items-title">Helpful items</h2>
+    <h3>Andersen 400 Series windows</h3>
+    <p>Andersen’s video demonstrates how to open double-hung windows for cleaning. Replacement parts are available from the <a href="https://parts.andersenwindows.com/">Andersen parts website</a>.</p>
+    <div class="building-media building-media-video">
+      <iframe src="https://www.youtube.com/embed/Adz3IBK5M38?si=Zasy5Sl0Iqv1AhDb" title="How to tilt Andersen 400 Series double-hung windows for cleaning" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </section>
+</div>
