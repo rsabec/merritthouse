@@ -40,7 +40,7 @@ permalink: /about/
       </figure>
     </div>
 
-    <p class="about-sources"><a href="https://www.harpswellislands.org/_files/ugd/0551f3_39e46b2c5c45430aae9eb2433d0811a7.pdf#page=21">Local history timeline</a> <span aria-hidden="true">·</span> <a href="https://tile.loc.gov/storage-services/service/ndnp/me/batch_me_iceboro_ver01/data/sn83016025/print/1901111401/0427.pdf#page=1">1901 steamboat timetable</a></p>
+    <p class="about-sources"><a href="https://hhltmaine.org/14880/when-steamboat-whistles-sounded-here-revisiting-some-steamboat-days-of-old-harpswell-with-john-goff/">Harpswell steamboat history</a> <span aria-hidden="true">·</span> <a href="https://tile.loc.gov/storage-services/service/ndnp/me/batch_me_iceboro_ver01/data/sn83016025/print/1901111401/0427.pdf#page=1">1901 steamboat timetable</a></p>
   </section>
 
   <section class="about-stowe" aria-labelledby="about-stowe-title">
